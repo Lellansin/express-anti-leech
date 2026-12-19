@@ -10,7 +10,7 @@
     "options": "0.0.5"
   },
   "devDependencies": {
-    "express": "~4.9.2"
+    "express": "^4.22.3"
   },
   "scripts": {
     "test": "cd ./test/express && npm test"
